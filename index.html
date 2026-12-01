@@ -39,6 +39,7 @@
 	<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
 
 	<link rel="stylesheet" href="css/styles.css">
+	<link rel="stylesheet" href="css/gift-guide-popup.css">
 
 	<!-- Google Fonts -->
 	<link rel="preconnect" href="https://fonts.googleapis.com">
@@ -101,10 +102,18 @@
 			},
 			{
 				"@type": "Question",
+				"name": "Do you take special orders?",
+				"acceptedAnswer": {
+					"@type": "Answer",
+					"text": "Yes! Whether you need larger quantities for an event, extra loaves for the holidays, or a favorite that isn't on this week's menu, just fill out a special order request. I'll reach out to confirm the details, then send you a link to complete your order through our online ordering system. As a very small bakery, my capacity is limited, so I can't guarantee every request - but I'll always do my best to make it work! Questions? Email me at Heidi@TheRusticCharm.com."
+				}
+			},
+			{
+				"@type": "Question",
 				"name": "How do I get my order?",
 				"acceptedAnswer": {
 					"@type": "Answer",
-					"text": "Pickups happen on Fridays at my home in Cottage Grove, Minnesota (I'll send you the exact address once you order!). When you check out, you'll pick a two-hour window between 7:30 AM and 6 PM. Just make sure to swing by before 6 PM, or your bread might get lonely!"
+					"text": "Pickups happen at my home in Cottage Grove, Minnesota (I'll send you the exact address once you order!). When you check out, you'll pick a two-hour window anytime from 5 PM Thursday through 6 PM Friday. Just make sure to swing by before 6 PM, or your bread might get lonely!"
 				}
 			},
 			{
@@ -120,7 +129,7 @@
 				"name": "Do you ship?",
 				"acceptedAnswer": {
 					"@type": "Answer",
-					"text": "I wish I could! However, state Cottage Food laws keep my loaves local - shipping isn't allowed."
+					"text": "I wish I could! However, state Cottage Food laws keep my loaves local - shipping isn't allowed yet. That is changing in 2027, but even then, shipping fresh bread is a challenge."
 				}
 			},
 			{
@@ -231,7 +240,7 @@
 					<div class="number">2</div>
 					<div class="description">
 						<h4>Pre-Order Early</h4>
-						<p>Because we honor a traditional slow fermentation process, quantities are limited. Pre-orders go live on Sunday morning and close on Tuesday evening&mdash;be sure to grab your favorites before they sell out!</p>
+						<p>Because we honor a traditional slow fermentation process, quantities are limited. Pre-orders go live on Sunday morning and close on Monday evening&mdash;be sure to grab your favorites before they sell out!</p>
 					</div>
 				</div><!-- .step -->
 
@@ -239,11 +248,19 @@
 					<div class="number">3</div>
 					<div class="description">
 						<h4>Pickup in Cottage Grove</h4>
-						<p>Swing by our home-based bakery in Cottage Grove, Minnesota during your pre-selected Friday pickup window. We're proud to serve fresh sourdough bread to customers in Cottage Grove and the surrounding areas. Your bread will be fresh, hand-wrapped, and ready for your table.</p>
+						<p>Swing by our home-based bakery in Cottage Grove, Minnesota during your pre-selected Thursday or Friday pickup window. We're proud to serve fresh sourdough bread to customers in Cottage Grove and the surrounding areas. Your bread will be fresh, hand-wrapped, and ready for your table.</p>
 					</div>
 				</div><!-- .step -->
 
 			</div><!-- .how-it-works -->
+
+
+			<div class="notifications special-orders" id="special-orders">
+				<h2>Special Orders</h2>
+				<p class="lead">Hosting a gathering, planning a holiday table, or need a larger batch than the weekly drop allows? Craving a favorite that isn't on this week's menu? I'd love to help make it happen.</p>
+				<p class="lead">Send me a special order request and I'll reach out to confirm the details. Once everything is set, you'll receive a link to complete your order through our online ordering system.</p>
+				<button><a href="https://docs.google.com/forms/d/e/1FAIpQLScYaWw22Tq8ASYWJnCb8UE7-JmBW3SzVtrKrOEoeeyErrt0UA/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">Request a Special Order</a></button>
+			</div><!-- .special-orders -->
 
 
 			<div class="faq" id="faq">
@@ -266,10 +283,18 @@
 				</details>
 
 				<details class="faq-item">
+					<summary>Do you take special orders?</summary>
+					<div class="faq-answer">
+						<p>Yes! Whether you need larger quantities for an event, extra loaves for the holidays, or a favorite that isn't on this week's menu, just fill out a <a href="https://docs.google.com/forms/d/e/1FAIpQLScYaWw22Tq8ASYWJnCb8UE7-JmBW3SzVtrKrOEoeeyErrt0UA/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">special order request</a>. I'll reach out to confirm the details, then send you a link to complete your order through our online ordering system.</p>
+						<p>As a very small bakery, my capacity is limited, so I can't guarantee every request&mdash;but I'll always do my best to make it work! Questions? Email me at <a href="mailto:Heidi@TheRusticCharm.com">Heidi@TheRusticCharm.com</a>.</p>
+					</div>
+				</details>
+
+				<details class="faq-item">
 					<summary>How do I get my order?</summary>
 					<div class="faq-answer">
-						<p>Pickups happen on Fridays at my home in Cottage Grove, Minnesota (I'll send you the exact address once you order!).</p>
-						<p>When you check out, you'll pick a two-hour window between 7:30 AM and 6 PM. Just make sure to swing by before 6 PM, or your bread might get lonely!</p>
+						<p>Pickups happen at my home in Cottage Grove, Minnesota (I'll send you the exact address once you order!).</p>
+						<p>When you check out, you'll pick a two-hour window anytime from 5 PM Thursday through 6 PM Friday. Just make sure to swing by before 6 PM, or your bread might get lonely!</p>
 					</div>
 				</details>
 
@@ -283,7 +308,7 @@
 				<details class="faq-item">
 					<summary>Do you ship?</summary>
 					<div class="faq-answer">
-						<p>I wish I could! However, state Cottage Food laws keep my loaves local&mdash;shipping isn't allowed.</p>
+						<p>I wish I could! However, state Cottage Food laws keep my loaves local&mdash;shipping isn't allowed yet. That is changing in 2027, but even then, shipping fresh bread is a challenge.</p>
 					</div>
 				</details>
 
@@ -307,9 +332,6 @@
 		</div><!-- .container -->
 
 	</div><!-- .content-wrap -->
-	
-
-</div>
 
 <footer>
 	<img src="images/rustic-charm-logo-dark.svg" alt="The Rustic Charm" loading="lazy">
@@ -326,6 +348,19 @@ Products are homemade and not subject to state inspection.</small>
 <small>©2026 The Rustic Charm. All rights reserved.</small>
 
 </footer>
+
+<dialog class="gift-popup" id="gift-guide-popup" aria-labelledby="gift-popup-title" tabindex="-1" autofocus>
+	<div class="gift-popup-inner">
+		<button type="button" class="gift-popup-close" data-popup-close aria-label="Close">&times;</button>
+		<h2 id="gift-popup-title">Need a Gift Idea?</h2>
+		<p>I'm proud to be a Silver Sponsor of the <strong>Meet the Minnesota Makers Holiday Gift Guide</strong>&mdash;a curated guide featuring more than 100 small businesses from across Minnesota.</p>
+		<p>Browse the guide and build a personalized list of your favorite Minnesota artists, artisans, makers, and producers. Then buy directly from them&mdash;no affiliate codes!</p>
+		<button class="gift-popup-cta"><a href="https://meettheminnesotamakers.com" target="_blank" rel="noopener noreferrer">Browse the Gift Guide</a></button>
+		<button type="button" class="gift-popup-later" data-popup-close>Maybe later</button>
+	</div>
+</dialog>
+
+<script src="js/gift-guide-popup.js" defer></script>
 
 </body>
 
